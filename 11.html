@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>validate phno</title> 
+    <body>
+        <script type="text/javascript">
+        function validatephone(num){
+            const re = /^\(?([0-9]{3})\)?[-. ]?([0-9]{4})$/g;
+                
+        let result = num.match(re);
+        if(result)
+        {
+
+        document.write('the number is valid');
+
+        }
+        else{
+            let num= prompt('Enternumber in XXX-XXX-XXXX format:"');
+            validatephone(num);        
+        }
+        }
+        let number=prompt('Enter the number XXX-XXX-XXXX'); 
+    </script>
+    </body>
+    </head>
+</html>
